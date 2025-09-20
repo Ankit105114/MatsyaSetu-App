@@ -1,0 +1,5512 @@
+{
+    "Gujarat": [
+      {
+        "id": 1,
+        "state": "Gujarat",
+        "fish_name": "Indian Mackerel",
+        "indian_name": "Bangda",
+        "species": "Rastrelliger kanagurta",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 2,
+        "state": "Gujarat",
+        "fish_name": "Bombay Duck",
+        "indian_name": "Bombil",
+        "species": "Harpadon nehereus",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/bombay-duck-fish.html"
+      },
+      {
+        "id": 3,
+        "state": "Gujarat",
+        "fish_name": "Ribbonfish",
+        "indian_name": "Chela",
+        "species": "Lepturacanthus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 4,
+        "state": "Gujarat",
+        "fish_name": "Silver Pomfret",
+        "indian_name": "Paplet",
+        "species": "Pampus argenteus",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/silver-pomfret.html"
+      },
+      {
+        "id": 5,
+        "state": "Gujarat",
+        "fish_name": "Black Pomfret",
+        "indian_name": "Kumily",
+        "species": "Parastromateus niger",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://create.vista.com/photos/black-pomfret/"
+      },
+      {
+        "id": 6,
+        "state": "Gujarat",
+        "fish_name": "White Pomfret",
+        "indian_name": "Safed Paplet",
+        "species": "Pampus chinensis",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.pescafresh.com/productdetail.aspx?pid=7"
+      },
+      {
+        "id": 7,
+        "state": "Gujarat",
+        "fish_name": "Kingfish / Seerfish",
+        "indian_name": "Surmai",
+        "species": "Scomberomorus commerson",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 8,
+        "state": "Gujarat",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "Kilimeen",
+        "species": "Nemipterus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.istockphoto.com/photos/golden-threadfin-bream"
+      },
+      {
+        "id": 9,
+        "state": "Gujarat",
+        "fish_name": "Croaker",
+        "indian_name": "Kora",
+        "species": "Johnius spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 10,
+        "state": "Gujarat",
+        "fish_name": "Hilsa",
+        "indian_name": "Ilish",
+        "species": "Tenualosa ilisha",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 11,
+        "state": "Gujarat",
+        "fish_name": "Jewfish / Giant Grouper",
+        "indian_name": "Koori",
+        "species": "Epinephelus lanceolatus",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/giant-group er"
+      },
+      {
+        "id": 12,
+        "state": "Gujarat",
+        "fish_name": "Snapper",
+        "indian_name": "Chempiyan",
+        "species": "Lutjanus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 13,
+        "state": "Gujarat",
+        "fish_name": "Trevally / Caranx",
+        "indian_name": "Parai",
+        "species": "Caranx spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 14,
+        "state": "Gujarat",
+        "fish_name": "Sardine",
+        "indian_name": "Mathi",
+        "species": "Sardinella longiceps / S. gibbosa",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 15,
+        "state": "Gujarat",
+        "fish_name": "Anchovy",
+        "indian_name": "Netholi",
+        "species": "Stolephorus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 16,
+        "state": "Gujarat",
+        "fish_name": "Mullet",
+        "indian_name": "Vaala",
+        "species": "Mugil cephalus / Mugilidae",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/mullet-fish"
+      },
+      {
+        "id": 17,
+        "state": "Gujarat",
+        "fish_name": "Pomfret",
+        "indian_name": "Pomfret",
+        "species": "General market mix",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 18,
+        "state": "Gujarat",
+        "fish_name": "Tuna",
+        "indian_name": "Choora",
+        "species": "Euthynnus / Thunnus juveniles",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 19,
+        "state": "Gujarat",
+        "fish_name": "Cobia",
+        "indian_name": "Cobia",
+        "species": "Rachycentron canadum",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/cobia-fish"
+      },
+      {
+        "id": 20,
+        "state": "Gujarat",
+        "fish_name": "Barracuda",
+        "indian_name": "Sheela",
+        "species": "Sphyraena spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/barracuda-fish"
+      },
+      {
+        "id": 21,
+        "state": "Gujarat",
+        "fish_name": "Lizardfish",
+        "indian_name": "Lizardfish",
+        "species": "Synodontidae",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 22,
+        "state": "Gujarat",
+        "fish_name": "Goatfish",
+        "indian_name": "Koonthal",
+        "species": "Mullidae",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 23,
+        "state": "Gujarat",
+        "fish_name": "Sole / Flounder",
+        "indian_name": "Maanthal",
+        "species": "Psettodes / Cynoglossus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 24,
+        "state": "Gujarat",
+        "fish_name": "Skates / Rays",
+        "indian_name": "Skates",
+        "species": "Market ray species",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/stingray"
+      },
+      {
+        "id": 25,
+        "state": "Gujarat",
+        "fish_name": "Grouper",
+        "indian_name": "Koori",
+        "species": "Epinephelus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "极://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 26,
+        "state": "Gujarat",
+        "fish_name": "Bombay Needlefish",
+        "indian_name": "Needlefish",
+        "species": "Tylosurus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 27,
+        "state": "Gujarat",
+        "fish_name": "Catfish",
+        "indian_name": "Keluthi",
+        "species": "Ariidae",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 28,
+        "state": "Gujarat",
+        "fish_name": "Eel",
+        "indian_name": "Vaala",
+        "species": "Conger / Anguilla types",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 29,
+        "state": "Gujarat",
+        "fish_name": "Oriental Sweetlips",
+        "indian_name": "Sweetlips",
+        "species": "Plectorhinchus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sweetlips-fish"
+      },
+      {
+        "id": 30,
+        "state": "Gujarat",
+        "fish_name": "Scat / Sciaenids",
+        "indian_name": "Korameenu",
+        "species": "Sciaenidae family",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sciaenid-fish"
+      },
+      {
+        "id": 31,
+        "state": "Gujarat",
+        "fish_name": "Silver Whiting",
+        "indian_name": "Whiting",
+        "species": "Sillago spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/silver-whiting"
+      },
+      {
+        "id": 32,
+        "state": "Gujarat",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "Ayakkura",
+        "species": "Trachurus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 33,
+        "state": "Gujarat",
+        "fish_name": "Indian Salmon / Ravas",
+        "indian_name": "Kaala",
+        "species": "Elagatis bipinnulata",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon"
+      },
+      {
+        "id": 34,
+        "state": "Gujarat",
+        "fish_name": "Threadfin",
+        "indian_name": "Viraal meen",
+        "species": "Polydactylus indicus",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      },
+      {
+        "id": 35,
+        "state": "Gujarat",
+        "fish_name": "Bombay Duck small varieties",
+        "indian_name": "Choti Bombil",
+        "species": "Subdivisions of Harpadon",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/bombay-duck-fish.html"
+      },
+      {
+        "id": 36,
+        "state": "Gujarat",
+        "fish_name": "Parrotfish (juveniles)",
+        "indian_name": "Kili meen",
+        "species": "Scaridae",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 37,
+        "state": "Gujarat",
+        "fish_name": "Tilapia",
+        "indian_name": "Ayila",
+        "species": "Oreochromis niloticus",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 38,
+        "state": "Gujarat",
+        "fish_name": "Common Carp",
+        "indian_name": "Common Carp",
+        "species": "Cyprinus carpio",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 39,
+        "state": "Gujarat",
+        "fish_name": "Pangasius / Basa",
+        "indian_name": "Pangasius",
+        "species": "Pangasius spp.",
+        "region": "Farmed/Imported",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 40,
+        "state": "Gujarat",
+        "fish_name": "Mudskipper",
+        "indian_name": "Mudskipper",
+        "species": "Periophthalmus spp.",
+        "region": "Estuarine",
+        "type_of_water": "Brackish",
+        "image": "https://www.shutterstock.com/search/mudskipper"
+      },
+      {
+        "id": 41,
+        "state": "Gujarat",
+        "fish_name": "Orange-spotted Grouper",
+        "indian_name": "Koori",
+        "species": "Epinephelus coioides",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/groupers"
+      },
+      {
+        "id": 42,
+        "state": "Gujarat",
+        "fish_name": "Pufferfish",
+        "indian_name": "Kuruthi",
+        "species": "Tetraodontidae",
+        "region": "Market presence",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 43,
+        "state": "Gujarat",
+        "fish_name": "Indian Sole",
+        "indian_name": "Maanthal",
+        "species": "Aseraggodes / Cynoglossus spp.",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 44,
+        "state": "Gujarat",
+        "fish_name": "Bombay Anchovy varieties",
+        "indian_name": "Netholi",
+        "species": "Local anchovy mixes",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 45,
+        "state": "Gujarat",
+        "fish_name": "Sprat / Lesser sardine mixes",
+        "indian_name": "Mathi",
+        "species": "Market catch",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sprat-fish"
+      },
+      {
+        "id": 46,
+        "state": "Gujarat",
+        "fish_name": "Small river carp species",
+        "indian_name": "Carp",
+        "species": "Local inland trade species",
+        "region": "Freshwater",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/river-carp"
+      },
+      {
+        "id": 47,
+        "state": "Gujarat",
+        "fish_name": "Snakehead",
+        "indian_name": "Channa spp.",
+        "species": "Channa spp.",
+        "region": "Introduced/farmed in some areas",
+        "type_of_water": "Freshwater",
+        "image": "极://www.shutterstock.com/search/snakehead-fish"
+      },
+      {
+        "id": 48,
+        "state": "Gujarat",
+        "fish_name": "Milkfish",
+        "indian_name": "Milkfish",
+        "species": "Chanos chanos",
+        "region": "Cultured coastal ponds",
+        "type_of_water": "Brackish/Cultured",
+        "image": "https://www.shutterstock.com/search/milkfish"
+      },
+      {
+        "id": 49,
+        "state": "Gujarat",
+        "fish_name": "Lesser spotted Snapper",
+        "indian_name": "Chempiyan",
+        "species": "Lutjanus russellii",
+        "region": "North-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/leopard-snapper"
+      },
+      {
+        "id": 50,
+        "state": "Gujarat",
+        "fish_name": "Small indigenous fishes",
+        "indian_name": "Small fishes",
+        "species": "Puntius / Amblypharyngodon spp.",
+        "region": "Freshwater",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/small-freshwater-fishes"
+      }
+    ],
+    "Kerala": [
+      {
+        "id": 1,
+        "state": "Kerala",
+        "fish_name": "Pearlspot",
+        "indian_name": "Karimeen / Etroplus suratensis",
+        "species": "Etroplus suratensis",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Brackish/Marine",
+        "image": "https://stock.adobe.com/search?k=karimeen"
+      },
+      {
+        "id": 2,
+        "state": "Kerala",
+        "fish_name": "Indian Mackerel",
+        "indian_name": "Bangda",
+        "species": "Rastrelliger kanagurta",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 3,
+        "state": "Kerala",
+        "fish_name": "Sardine",
+        "indian_name": "Mathi / Sardinella longiceps",
+        "species": "Sardinella longiceps",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/mathi-fish"
+      },
+      {
+        "id": 4,
+        "state": "Kerala",
+        "fish_name": "Anchovy",
+        "ind极_name": "Netholi / Stolephorus spp.",
+        "species": "Stolephorus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Mar极",
+        "image": "https://stock.adobe.com/search?k=netholi"
+      },
+      {
+        "id": 5,
+        "state": "Kerala",
+        "fish_name": "Ribbonfish",
+        "indian_name": "Chela / hairtail",
+        "species": "Trichiurus lepturus",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://freshkerala.co.in/product/ribbon-fish-vaala/"
+      },
+      {
+        "id极": 6,
+        "state": "Kerala",
+        "fish_name": "Silver Pomfret",
+        "indian_name": "Paplet",
+        "species": "Pampus argenteus",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/pomfret-fish.html"
+      },
+      {
+        "id": 7,
+        "state": "Kerala",
+        "fish_name": "Black Pomf极",
+        "indian_name": "Kumily",
+        "species": "Parastromateus niger",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.dreamstime.com/photos-images/indian-fish-raw-black-pomfret.html"
+      },
+      {
+        "id": 8,
+        "state": "Kerala",
+        "fish_name": "Indian Salmon / Ravas",
+        "indian_name": "Kaala",
+        "species": "Elagatis bipinnulata",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 9,
+        "state": "Kerala",
+        "fish_name": "Seerfish / King Mackerel",
+        "indian_name": "Neymeen",
+        "species": "Scomberomorus guttatus",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 10,
+        "state": "Kerala",
+        "fish_name": "Tuna",
+        "indian_name": "Choora",
+        "species": "Thunnus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 11,
+        "state": "Kerala",
+        "fish_name": "Barracuda",
+        "indian_name": "Sheela",
+        "species": "Sphyraena spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/barracuda-fish"
+      },
+      {
+        "id": 12,
+        "state": "Kerala",
+        "fish_name": "Trevally",
+        "indian_name": "Parai",
+        "species": "Caranx spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-f极"
+      },
+      {
+        "id": 13,
+        "state": "Kerala",
+        "fish_name": "Snapper",
+        "indian_name": "Chempiyan / Lutjanus spp.",
+        "species": "Lutjanus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 14,
+        "state": "Kerala",
+        "fish_name": "Grouper",
+        "indian_name": "Koori / Epinephelus spp.",
+        "species": "Epinephelus spp.",
+        "region": "极uth-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 15,
+        "state": "Kerala",
+        "fish_name": "Pomfret varieties",
+        "indian_name": "Pomfret",
+        "species": "Multiple species",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 16,
+        "state": "Kerala",
+        "fish_name": "Mullet",
+        "indian_name": "Vaala",
+        "species": "Mugilidae",
+   "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/mullet-fish"
+      },
+      {
+        "id": 17,
+        "state": "Kerala",
+        "fish_name": "Catfish",
+        "indian_name": "Keluthi / Ariidae",
+        "species": "Ariidae",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Estuarine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 18,
+        "state": "Kerala",
+        "fish_name": "Eel",
+        "indian_name": "Vaala",
+        "species": "Multiple species",
+        "region": "South-West Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 19,
+        "state": "Kerala",
+        "fish_name": "Tilapia",
+        "indian_name": "Ayila / Oreochromis niloticus",
+        "species": "Oreochromis niloticus",
+        "region": "极ultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 20,
+        "state": "Kerala",
+        "fish_name": "Threadfin",
+        "indian_name": "Viraal meen",
+        "species": "Polynemus indicus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      },
+      {
+        "id": 21,
+        "state": "极erala",
+        "fish_name": "Goatfish",
+        "indian_name": "Koonthal",
+        "极ecies": "Mullidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 22,
+        "state": "Kerala",
+        "fish_name": "Sciaenids",
+        "indian_name": "Korameenu",
+        "species": "Sciaenidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sciaenid-fish"
+      },
+      {
+        "id": 23,
+        "state": "Kerala",
+        "fish_name": "Hilsa",
+        "indian_name": "Ilish",
+        "species": "Tenualosa ilisha",
+        "region": "South-West Coast (seasonal)",
+        "type_of_water": "Marine/Estuar极",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 24,
+        "state": "Kerala",
+        "fish_name": "Pufferfish",
+        "indian_name": "Kuruthi",
+        "species": "Tetraodontidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 25,
+        "state": "Kerala",
+        "fish_name": "Sole / Flounder",
+        "indian_name": "Maanthal",
+        "species": "Cynoglossus spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 26,
+        "state": "Kerala",
+        "fish_name": "Lizardfish",
+        "indian_name": "Lizardfish",
+        "species": "Synodontidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 27,
+        "state": "Kerala",
+        "fish_name": "Lesser sardines",
+        "indian_name": "Kurumthotti",
+        "species": "Multiple smaller sardine species",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lesser-sardine"
+      },
+      {
+        "id": 28,
+        "state": "Kerala",
+        "fish_name": "Pomfret small species",
+        "indian_name": "Choti Pomfret",
+        "species": "Small variety market species",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+   },
+      {
+        "id": 29,
+        "state": "Kerala",
+        "fish_name": "Anchovy fry",
+        "indian_name": "Karikadi dried",
+        "species": "Stolephorus spp. fry",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 30,
+        "state": "Kerala",
+        "fish_name": "Snakehead",
+        "indian_name": "Channa spp.",
+        "species": "Channa spp.",
+        "region": "Inland/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/snakehead-fish"
+      },
+      {
+        "id": 31,
+        "state": "Kerala",
+        "fish_name": "Murrel",
+        "indian_name": "Korameenu freshwater",
+        "species": "Channa striata",
+        "region": "Inland/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/murrel-fish"
+      },
+      {
+        "id": 32,
+        "state": "Kerala",
+        "fish_name": "Yellowfin Tuna",
+        "indian_name": "Choora",
+        "species": "Thunnus albacares",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/yellowfin-tuna"
+      },
+      {
+        "id": 33,
+        "state": "Kerala",
+        "fish_name": "Cuttlefish & squid",
+        "indian_name": "Cuttlefish",
+        "species": "Cephalopods",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://极.shutterstock.com/search/cuttlefish"
+      },
+      {
+        "id": 34,
+        "state": "Kerala",
+        "fish_name": "Pearlspot cultured",
+        "indian_name": "Karimeen",
+        "species": "Etroplus suratensis",
+        "region": "Cultured brackish water",
+        "type_of极 water": "Brackish Cultured",
+        "image": "https://stock.adobe.com/search?极=karimeen"
+      },
+      {
+        "id": 35,
+        "state": "Kerala",
+        "fish_name": "Indian Threadfish / Leatherjacket",
+        "indian_name": "Leatherjacket",
+        "species": "Odonus niger / Monacanthidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/leatherjacket-fish"
+      },
+      {
+        "id": 36,
+        "state": "Kerala",
+        "fish_name": "Rohu",
+        "indian_name": "Rohu",
+        "species": "Labeo rohita",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/rohu-fish"
+      },
+      {
+        "id": 37,
+        "state": "Kerala",
+        "fish_name": "Catla",
+        "indian_name": "Catla",
+        "species": "Catla catla",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/catla-fish"
+      },
+      {
+        "id": 38,
+        "state": "Kerala",
+        "fish_name": "Mrigal",
+        "indian_name": "Mrigal",
+        "species": "Cirrhinus mrigala",
+        "region": "Freshwater In极",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mrigal-fish"
+      },
+      {
+        "id": 39,
+        "state": "Kerala",
+        "fish_name": "Common Carp",
+        "indian_name": "Common Carp",
+        "species": "Cyprinus carpio",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 40,
+        "state": "Kerala",
+        "fish_name": "Pangasius",
+        "indian_name": "Pangasius",
+        "species": "Pangasius spp.",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 41,
+        "state": "Kerala",
+        "fish_name": "Milkfish",
+        "indian_name": "Milkfish",
+        "species": "Chanos chanos",
+        "region": "Cultured Coastal Ponds",
+        "type_of_water": "Brackish/Cultured",
+        "image": "https://www.shutterstock.com/search/milkfish"
+      },
+      {
+        "id": 42,
+        "state": "Kerala",
+        "fish_name": "Escolar",
+        "indian_name": "Escolar",
+        "species": "Lepidocybium flavobrunneum",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "极": "https://www.shutterstock.com/search/escolar-fish"
+      },
+      {
+        "id": 43,
+        "state": "Kerala",
+        "fish_name": "Scorpionfish",
+        "indian_name": "Scorpionfish",
+        "species": "Scorpaenidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scorpionfish"
+      },
+      {
+        "id": 44,
+        "state": "Kerala",
+        "fish_name": "Triggerfish",
+        "indian_name": "Poovalan",
+        "species": "Balistidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/triggerfish"
+      },
+      {
+        "id": 45,
+        "state": "Kerala",
+        "fish_name": "Parrotfish",
+        "indian_name": "Kili meen",
+        "species": "Scaridae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 46,
+        "state": "Kerala",
+        "fish_name": "Dolphinfish",
+        "indian_name": "Manthari",
+        "species": "Coryphaena hippurus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 47,
+        "state": "Kerala",
+        "fish_name": "Needlefish",
+        "indian_name": "Needlefish",
+        "species": "Belonidae",
+        "region": "South-West极",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 48,
+        "state": "Kerala",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "Ayakkura",
+        "species": "Carangidae",
+        "极gion": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 49,
+        "state": "Kerala",
+        "fish_name": "Small indigenous fishes",
+        "indian_name": "Puntius, Garra etc.",
+        "species": "Various",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/small-freshwater-fishes"
+      },
+      {
+        "id": 50,
+        "state": "Kerala",
+        "fish_name": "Small indigenous fishes",
+        "indian_name": "Mixed SIFs",
+        "species": "Various",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/small-freshwater-fishes"
+      }
+    ],
+    "Maharashtra": [
+      {
+        "id": 1,
+        "state": "Maharashtra",
+        "fish_name": "Bombay Duck",
+        "indian_name": "Bombil",
+        "species": "Harpadon nehereus",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/bombay-duck-fish.html"
+      },
+      {
+        "id": 2,
+        "state": "Maharashtra",
+        "fish_name": "Indian Mackerel",
+        "indian_name": "Bangda",
+        "species": "Rastrelliger kanagurta",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 3,
+        "state": "Maharashtra",
+        "fish_name": "Sardine",
+        "indian_name": "Pedvey",
+        "species": "Sardinella spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 4,
+        "state": "Maharashtra",
+        "fish_name": "Pomfret",
+        "indian_name": "White & Black Pomfret",
+        "species": "Multiple Pomfret species",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 5,
+        "state": "Maharashtra",
+        "fish_name": "Silver Pomfret",
+        "indian_name": "",
+        "species": "Pampus argenteus",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/silver-pomfret.html"
+      },
+      {
+        "id": 6,
+        "state": "Maharashtra",
+        "fish_name": "Ribbonfish",
+        "indian_name": "",
+        "species": "Lepturacanthus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 7,
+        "state": "Maharashtra",
+        "fish_name": "Kingfish / Seerfish",
+        "indian_name": "Surmai",
+        "species": "Scomberomorus commerson",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 8,
+        "state": "Maharashtra",
+        "fish_name": "Snapper",
+        "indian_name": "",
+        "species": "Lutjanus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 9,
+        "state": "Maharashtra",
+        "fish_name": "Trevally",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 10,
+        "state": "Maharashtra",
+        "fish_name": "Tuna",
+        "indian_name": "",
+        "species": "Thunnus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 11,
+        "state": "Maharashtra",
+        "fish_name": "Barracuda",
+        "indian_name": "",
+        "species": "Sphyraena spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/barracuda-fish"
+      },
+      {
+        "id": 12,
+        "state": "Maharashtra",
+        "fish_name": "Mullet",
+        "indian_name": "",
+        "species": "Mugilidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/mullet-fish"
+      },
+      {
+        "id": 13,
+        "state": "Maharashtra",
+        "fish_name": "Croaker",
+        "indian_name": "",
+        "species": "Sciaenidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 14,
+        "state": "Maharashtra",
+        "fish_name": "Anchovy",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 15,
+        "state": "Maharashtra",
+        "fish_name": "Lizardfish",
+        "indian_name": "Koth or Lizard-types",
+        "species": "Synodontidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 16,
+        "state": "Maharashtra",
+        "fish_name": "Goatfish",
+        "indian_name": "",
+        "species": "Mullidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 17,
+        "state": "Maharashtra",
+        "fish_name": "Grouper",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 18,
+        "state": "Maharashtra",
+        "fish_name": "Catfish",
+        "indian_name": "Ariids",
+        "species": "Ariidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Estuarine/Marine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 19,
+        "state": "Maharashtra",
+        "fish_name": "Eel",
+        "indian_name": "",
+        "species": "Multiple types",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 20,
+        "state": "Maharashtra",
+        "fish_name": "Sole / Flounder",
+        "indian_name": "",
+        "species": "Cynoglossus / Psettodes",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 21,
+        "state": "Maharashtra",
+        "fish_name": "Threadfin",
+        "indian_name": "",
+        "species": "Polynemidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      },
+      {
+        "id": 22,
+        "state": "Maharashtra",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "",
+        "species": "Trachurus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 23,
+        "state": "Maharashtra",
+        "fish_name": "Scad",
+        "indian_name": "",
+        "species": "Decapterus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scad-fish"
+      },
+      {
+        "id": 24,
+        "state": "Maharashtra",
+        "fish_name": "Hilsa",
+        "indian_name": "Seasonal",
+        "species": "Tenualosa ilisha",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 25,
+        "state": "Maharashtra",
+        "fish_name": "Sardinella variants",
+        "indian_name": "",
+        "species": "Sardinella spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardinella-fish"
+      },
+      {
+        "id": 26,
+        "state": "Maharashtra",
+        "fish_name": "Tilapia",
+        "indian_name": "Farming presence",
+        "species": "Oreochromis niloticus",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 27,
+        "state": "Maharashtra",
+        "fish_name": "Common Carp",
+        "indian_name": "",
+        "species": "Cyprinus carpio",
+        "region": "Cultured",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 28,
+        "state": "Maharashtra",
+        "fish_name": "Pangasius",
+        "indian_name": "",
+        "species": "Pangasius spp.",
+        "region": "Farming presence",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 29,
+        "state": "Maharashtra",
+        "fish_name": "Milkfish",
+        "indian_name": "",
+        "species": "Chanos chanos",
+        "region": "Cultured",
+        "type_of_water": "Brackish/Cultured",
+        "image": "https://www.shutterstock.com/search/milkfish"
+      },
+      {
+        "id": 30,
+        "state": "Maharashtra",
+        "fish_name": "Parrotfish",
+        "indian_name": "",
+        "species": "Scaridae juveniles",
+        "region": "Reef",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 31,
+        "state": "Maharashtra",
+        "fish_name": "Spotted Jewfish / small groupers",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/jewfish"
+      },
+      {
+        "id": 32,
+        "state": "Maharashtra",
+        "fish_name": "Pufferfish",
+        "indian_name": "Minor market presence",
+        "species": "Tetraodontidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 33,
+        "state": "Maharashtra",
+        "fish_name": "Scorpionfish / rock cod",
+        "indian_name": "Minor market",
+        "species": "Scorpaenidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scorpionfish"
+      },
+      {
+        "id": 34,
+        "state": "Maharashtra",
+        "fish_name": "Dolphinfish / Mahi-mahi",
+        "indian_name": "",
+        "species": "Coryphaena hippurus",
+        "region": "Offshore",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 35,
+        "state": "Maharashtra",
+        "fish_name": "Escolar / Oilfish",
+        "indian_name": "Occasional deep sea",
+        "species": "Lepidocybium flavobrunneum",
+        "region": "Deep sea",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/escolar-fish"
+      },
+      {
+        "id": 36,
+        "state": "Maharashtra",
+        "fish_name": "Needlefish / Belonidae",
+        "indian_name": "Various types",
+        "species": "Belonidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 37,
+        "state": "Maharashtra",
+        "fish_name": "Small river carps",
+        "indian_name": "Various species",
+        "species": "Rohu, Catla, Mrigal",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/rohu-fish"
+      },
+      {
+        "id": 38,
+        "state": "Maharashtra",
+        "fish_name": "Snakehead",
+        "indian_name": "Channa spp.",
+        "species": "Channa spp.",
+        "region": "Inland markets",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/snakehead-fish"
+      },
+      {
+        "id": 39,
+        "state": "Maharashtra",
+        "fish_name": "Murrel",
+        "indian_name": "",
+        "species": "Channa striata",
+        "region": "Freshwater markets",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/murrel-fish"
+      },
+      {
+        "id": 40,
+        "state": "Maharashtra",
+        "fish_name": "Silver Whiting",
+        "indian_name": "",
+        "species": "Sillago spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/silver-whiting"
+      },
+      {
+        "id": 41,
+        "state": "Maharashtra",
+        "fish_name": "Snapper juvenile",
+        "indian_name": "",
+        "species": "Lutjanus spp. juveniles",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 42,
+        "state": "Maharashtra",
+        "fish_name": "Indian Salmon",
+        "indian_name": "",
+        "species": "Elagatis bipinnulata",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon"
+      },
+      {
+        "id": 43,
+        "state": "Maharashtra",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "",
+        "species": "Nemipterus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-bream"
+      },
+      {
+        "id": 44,
+        "state": "Maharashtra",
+        "fish_name": "Coral reef species",
+        "indian_name": "",
+        "species": "Minor coral reef fishes",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/coral-reef-fish"
+      },
+      {
+        "id": 45,
+        "state": "Maharashtra",
+        "fish_name": "Small indigenous fishes",
+        "indian_name": "",
+        "species": "Puntius, Rasbora etc.",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/small-freshwater-fishes"
+      },
+      {
+        "id": 46,
+        "state": "Maharashtra",
+        "fish_name": "Anchovy fry & small pelagics",
+        "indian_name": "Used dried",
+        "species": "Various small pelagic fishes",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 47,
+        "state": "Maharashtra",
+        "fish_name": "Lesser-spotted trevally",
+        "indian_name": "Small carangids",
+        "species": "",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 48,
+        "state": "Maharashtra",
+        "fish_name": "Indian Pompano",
+        "indian_name": "",
+        "species": "Trachinotus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-pompano"
+      },
+      {
+        "id": 49,
+        "state": "Maharashtra",
+        "fish_name": "Small estuarine species mix",
+        "indian_name": "Gobies, Blennies etc.",
+        "species": "Various estuarine fishes",
+        "region": "Estuarine markets",
+        "type_of_water": "Estuarine",
+        "image": "https://www.shutterstock.com/search/goby-fish"
+      }
+    ],
+  
+    "Tamil Nadu": [
+      {
+        "id": 1,
+        "state": "Tamil Nadu",
+        "fish_name": "Tuna",
+        "indian_name": "",
+        "species": "Thunnus spp.",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 2,
+        "state": "Tamil Nadu",
+        "fish_name": "Yellowfin Tuna",
+        "indian_name": "",
+        "species": "Thunnus albacares",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/yellowfin-tuna"
+      },
+      {
+        "id": 3,
+        "state": "Tamil Nadu",
+        "fish_name": "Skipjack Tuna",
+        "indian_name": "",
+        "species": "Katsuwonus pelamis",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/skipjack-tuna"
+      },
+      {
+        "id": 4,
+        "state": "Tamil Nadu",
+        "fish_name": "Bigeye Tuna",
+        "indian_name": "",
+        "species": "Thunnus obesus",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/bigeye-tuna"
+      },
+      {
+        "id": 5,
+        "state": "Tamil Nadu",
+        "fish_name": "Seerfish / King Mackerel",
+        "indian_name": "",
+        "species": "Scomberomorus guttatus",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 6,
+        "state": "Tamil Nadu",
+        "fish_name": "Barracuda",
+        "indian_name": "",
+        "species": "Sphyraena spp.",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/barracuda-fish"
+      },
+      {
+        "id": 7,
+        "state": "Tamil Nadu",
+        "fish_name": "Pomfret",
+        "indian_name": "",
+        "species": "Multiple Pomfret Species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 8,
+        "state": "Tamil Nadu",
+        "fish_name": "Silver Pomfret",
+        "indian_name": "",
+        "species": "Pampus argenteus",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/silver-pomfret.html"
+      },
+      {
+        "id": 9,
+        "state": "Tamil Nadu",
+        "fish_name": "Black Pomfret",
+        "indian_name": "",
+        "species": "Parastromateus niger",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.dreamstime.com/photos-images/indian-fish-raw-black-pomfret.html"
+      },
+      {
+        "id": 10,
+        "state": "Tamil Nadu",
+        "fish_name": "White Pomfret",
+        "indian_name": "",
+        "species": "Pampus chinensis",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.pescafresh.com/productdetail.aspx?pid=7"
+      },
+      {
+        "id": 11,
+        "state": "Tamil Nadu",
+        "fish_name": "Indian Mackerel",
+        "indian_name": "",
+        "species": "Rastrelliger kanagurta",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 12,
+        "state": "Tamil Nadu",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 13,
+        "state": "Tamil Nadu",
+        "fish_name": "Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 14,
+        "state": "Tamil Nadu",
+        "fish_name": "Anchovy",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 15,
+        "state": "Tamil Nadu",
+        "fish_name": "Ribbonfish",
+        "indian_name": "",
+        "species": "Trichiurus lepturus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 16,
+        "state": "Tamil Nadu",
+        "fish_name": "Croaker",
+        "indian_name": "",
+        "species": "Sciaenidae family",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 17,
+        "state": "Tamil Nadu",
+        "fish_name": "Jewfish",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/jewfish"
+      },
+      {
+        "id": 18,
+        "state": "Tamil Nadu",
+        "fish_name": "Snapper",
+        "indian_name": "",
+        "species": "Lutjanus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 19,
+        "state": "Tamil Nadu",
+        "fish_name": "Grouper",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 20,
+        "state": "Tamil Nadu",
+        "fish_name": "Trevally",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 21,
+        "state": "Tamil Nadu",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "",
+        "species": "Nemipterus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-bream"
+      },
+      {
+        "id": 22,
+        "state": "Tamil Nadu",
+        "fish_name": "Goatfish",
+        "indian_name": "",
+        "species": "Mullidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 23,
+        "state": "Tamil Nadu",
+        "fish_name": "Sole",
+        "indian_name": "",
+        "species": "Cynoglossus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 24,
+        "state": "Tamil Nadu",
+        "fish_name": "Flatfish",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flatfish"
+      },
+      {
+        "id": 25,
+        "state": "Tamil Nadu",
+        "fish_name": "Eel",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 26,
+        "state": "Tamil Nadu",
+        "fish_name": "Catfish",
+        "indian_name": "",
+        "species": "Ariidae",
+        "region": "East Coast",
+        "type_of_water": "Estuarine/Marine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 27,
+        "state": "Tamil Nadu",
+        "fish_name": "Scat",
+        "indian_name": "",
+        "species": "Scatophagus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scat-fish"
+      },
+      {
+        "id": 28,
+        "state": "Tamil Nadu",
+        "fish_name": "Parrotfish",
+        "indian_name": "",
+        "species": "Scaridae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 29,
+        "state": "Tamil Nadu",
+        "fish_name": "Surgeonfish",
+        "indian_name": "",
+        "species": "Acanthuridae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/surgeonfish"
+      },
+      {
+        "id": 30,
+        "state": "Tamil Nadu",
+        "fish_name": "Pufferfish",
+        "indian_name": "",
+        "species": "Tetraodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 31,
+        "state": "Tamil Nadu",
+        "fish_name": "Lizardfish",
+        "indian_name": "",
+        "species": "Synodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 32,
+        "state": "Tamil Nadu",
+        "fish_name": "Triggerfish",
+        "indian_name": "",
+        "species": "Balistidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/triggerfish"
+      },
+      {
+        "id": 33,
+        "state": "Tamil Nadu",
+        "fish_name": "Sweetlip",
+        "indian_name": "",
+        "species": "Plectorhinchus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sweetlip-fish"
+      },
+      {
+        "id": 34,
+        "state": "Tamil Nadu",
+        "fish_name": "Halfbeak fish",
+        "indian_name": "",
+        "species": "Hemiramphidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/halfbeak-fish"
+      },
+      {
+        "id": 35,
+        "state": "Tamil Nadu",
+        "fish_name": "Needlefish",
+        "indian_name": "",
+        "species": "Belonidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 36,
+        "state": "Tamil Nadu",
+        "fish_name": "Indian Salmon",
+        "indian_name": "",
+        "species": "Elagatis bipinnulata",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 37,
+        "state": "Tamil Nadu",
+        "fish_name": "Dolphinfish",
+        "indian_name": "",
+        "species": "Coryphaena hippurus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 38,
+        "state": "Tamil Nadu",
+        "fish_name": "Escolar",
+        "indian_name": "",
+        "species": "Lepidocybium flavobrunneum",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/escolar-fish"
+      },
+      {
+        "id": 39,
+        "state": "Tamil Nadu",
+        "fish_name": "Tilapia",
+        "indian_name": "",
+        "species": "Oreochromis niloticus",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 40,
+        "state": "Tamil Nadu",
+        "fish_name": "Pangasius",
+        "indian_name": "",
+        "species": "Pangasius spp.",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 41,
+        "state": "Tamil Nadu",
+        "fish_name": "Rohu",
+        "indian_name": "",
+        "species": "Labeo rohita",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/rohu-fish"
+      },
+      {
+        "id": 42,
+        "state": "Tamil Nadu",
+        "fish_name": "Catla",
+        "indian_name": "",
+        "species": "Catla catla",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/catla-fish"
+      },
+      {
+        "id": 43,
+        "state": "Tamil Nadu",
+        "fish_name": "Mrigal",
+        "indian_name": "",
+        "species": "Cirrhinus mrigala",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mrigal-fish"
+      },
+      {
+        "id": 44,
+        "state": "Tamil Nadu",
+        "fish_name": "Common Carp",
+        "indian_name": "",
+        "species": "Cyprinus carpio",
+        "region": "Cultured",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 45,
+        "state": "Tamil Nadu",
+        "fish_name": "Murrel",
+        "indian_name": "",
+        "species": "Channa striata",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/murrel-fish"
+      },
+      {
+        "id": 46,
+        "state": "Tamil Nadu",
+        "fish_name": "Mahseer",
+        "indian_name": "",
+        "species": "Tor spp.",
+        "region": "Riverine",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mahseer"
+      },
+      {
+        "id": 47,
+        "state": "Tamil Nadu",
+        "fish_name": "Pearlspot",
+        "indian_name": "Introduced aquaculture",
+        "species": "Etroplus suratensis",
+        "region": "Brackish/Cultured",
+        "type_of_water": "Brackish",
+        "image": "https://stock.adobe.com/search?k=karimeen"
+      },
+      {
+        "id": 48,
+        "state": "Tamil Nadu",
+        "fish_name": "Milkfish",
+        "indian_name": "Cultured",
+        "species": "Chanos chanos",
+        "region": "Cultured Coastal Ponds",
+        "type_of_water": "Brackish/Cultured",
+        "image": "https://www.shutterstock.com/search/milkfish"
+      },
+      {
+        "id": 49,
+        "state": "Tamil Nadu",
+        "fish_name": "Indian Pompano",
+        "indian_name": "",
+        "species": "Trachinotus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-pompano"
+      },
+      {
+        "id": 50,
+        "state": "Tamil Nadu",
+        "fish_name": "Reef cod",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/reef-cod"
+      }
+    ],
+  
+    "Andhra Pradesh": [
+      {
+        "id": 1,
+        "state": "Andhra Pradesh",
+        "fish_name": "Rohu",
+        "indian_name": "",
+        "species": "Labeo rohita",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/rohu-fish"
+      },
+      {
+        "id": 2,
+        "state": "Andhra Pradesh",
+        "fish_name": "Catla",
+        "indian_name": "",
+        "species": "Catla catla",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/catla-fish"
+      },
+      {
+        "id": 3,
+        "state": "Andhra Pradesh",
+        "fish_name": "Mrigal",
+        "indian_name": "",
+        "species": "Cirrhinus mrigala",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mrigal-fish"
+      },
+      {
+        "id": 4,
+        "state": "Andhra Pradesh",
+        "fish_name": "Calbasu",
+        "indian_name": "",
+        "species": "Labeo calbasu",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/calbasu-fish"
+      },
+      {
+        "id": 5,
+        "state": "Andhra Pradesh",
+        "fish_name": "Hilsa (Pulasa)",
+        "indian_name": "Pulasa",
+        "species": "Tenualosa ilisha",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 6,
+        "state": "Andhra Pradesh",
+        "fish_name": "Murrel (Korameenu)",
+        "indian_name": "",
+        "species": "Channa striata",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/murrel-fish"
+      },
+      {
+        "id": 7,
+        "state": "Andhra Pradesh",
+        "fish_name": "Snakehead",
+        "indian_name": "",
+        "species": "Channa spp.",
+        "region": "Inland/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/snakehead-fish"
+      },
+      {
+        "id": 8,
+        "state": "Andhra Pradesh",
+        "fish_name": "Catfish",
+        "indian_name": "",
+        "species": "Ariidae",
+        "region": "Marine/Estuarine",
+        "type_of_water": "Estuarine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 9,
+        "state": "Andhra Pradesh",
+        "fish_name": "Tilapia",
+        "indian_name": "",
+        "species": "Oreochromis niloticus",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 10,
+        "state": "Andhra Pradesh",
+        "fish_name": "Pangasius",
+        "indian_name": "",
+        "species": "Pangasius spp.",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 11,
+        "state": "Andhra Pradesh",
+        "fish_name": "Indian Mackerel",
+        "indian_name": "",
+        "species": "Rastrelliger kanagurta",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 12,
+        "state": "Andhra Pradesh",
+        "fish_name": "Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 13,
+        "state": "Andhra Pradesh",
+        "fish_name": "Anchovy",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 14,
+        "state": "Andhra Pradesh",
+        "fish_name": "Ribbonfish",
+        "indian_name": "",
+        "species": "Trichiurus lepturus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 15,
+        "state": "Andhra Pradesh",
+        "fish_name": "Seerfish",
+        "indian_name": "",
+        "species": "Scomberomorus guttatus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 16,
+        "state": "Andhra Pradesh",
+        "fish_name": "Pomfret",
+        "indian_name": "",
+        "species": "Multiple Pomfret species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 17,
+        "state": "Andhra Pradesh",
+        "fish_name": "Trevally",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 18,
+        "state": "Andhra Pradesh",
+        "fish_name": "Snapper",
+        "indian_name": "",
+        "species": "Lutjanus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 19,
+        "state": "Andhra Pradesh",
+        "fish_name": "Grouper",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 20,
+        "state": "Andhra Pradesh",
+        "fish_name": "Croaker",
+        "indian_name": "",
+        "species": "Sciaenidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 21,
+        "state": "Andhra Pradesh",
+        "fish_name": "Barracuda",
+        "indian_name": "",
+        "species": "Sphyraena spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/barracuda-fish"
+      },
+      {
+        "id": 22,
+        "state": "Andhra Pradesh",
+        "fish_name": "Threadfin",
+        "indian_name": "",
+        "species": "Polynemidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      },
+      {
+        "id": 23,
+        "state": "Andhra Pradesh",
+        "fish_name": "Goatfish",
+        "indian_name": "",
+        "species": "Mullidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 24,
+        "state": "Andhra Pradesh",
+        "fish_name": "Sole",
+        "indian_name": "",
+        "species": "Cynoglossus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 25,
+        "state": "Andhra Pradesh",
+        "fish_name": "Flatfish",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flatfish"
+      },
+      {
+        "id": 26,
+        "state": "Andhra Pradesh",
+        "fish_name": "Eel",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 27,
+        "state": "Andhra Pradesh",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "",
+        "species": "Nemipterus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-bream"
+      },
+      {
+        "id": 28,
+        "state": "Andhra Pradesh",
+        "fish_name": "Scat",
+        "indian_name": "",
+        "species": "Scatophagus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scat-fish"
+      },
+      {
+        "id": 29,
+        "state": "Andhra Pradesh",
+        "fish_name": "Parrotfish",
+        "indian_name": "",
+        "species": "Scaridae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 30,
+        "state": "Andhra Pradesh",
+        "fish_name": "Pufferfish",
+        "indian_name": "",
+        "species": "Tetraodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 31,
+        "state": "Andhra Pradesh",
+        "fish_name": "Halfbeak fish",
+        "indian_name": "",
+        "species": "Hemiramphidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/halfbeak-fish"
+      },
+      {
+        "id": 32,
+        "state": "Andhra Pradesh",
+        "fish_name": "Needlefish",
+        "indian_name": "",
+        "species": "Belonidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 33,
+        "state": "Andhra Pradesh",
+        "fish_name": "Dolphinfish",
+        "indian_name": "",
+        "species": "Coryphaena hippurus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 34,
+        "state": "Andhra Pradesh",
+        "fish_name": "Indian Salmon",
+        "indian_name": "",
+        "species": "Elagatis bipinnulata",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 35,
+        "state": "Andhra Pradesh",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 36,
+        "state": "Andhra Pradesh",
+        "fish_name": "Lizardfish",
+        "indian_name": "",
+        "species": "Synodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 37,
+        "state": "Andhra Pradesh",
+        "fish_name": "Indian Oil Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/oil-sardine"
+      },
+      {
+        "id": 38,
+        "state": "Andhra Pradesh",
+        "fish_name": "Escolar",
+        "indian_name": "",
+        "species": "Lepidocybium flavobrunneum",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/escolar-fish"
+      },
+      {
+        "id": 39,
+        "state": "Andhra Pradesh",
+        "fish_name": "Tuna",
+        "indian_name": "",
+        "species": "Thunnus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 40,
+        "state": "Andhra Pradesh",
+        "fish_name": "Yellowfin Tuna",
+        "indian_name": "",
+        "species": "Thunnus albacares",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/yellowfin-tuna"
+      },
+      {
+        "id": 41,
+        "state": "Andhra Pradesh",
+        "fish_name": "Bigeye Tuna",
+        "indian_name": "",
+        "species": "Thunnus obesus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/bigeye-tuna"
+      },
+      {
+        "id": 42,
+        "state": "Andhra Pradesh",
+        "fish_name": "Milkfish",
+        "indian_name": "",
+        "species": "Chanos chanos",
+        "region": "Cultured/Farmed Coastal Ponds",
+        "type_of_water": "Brackish",
+        "image": "https://www.shutterstock.com/search/milkfish"
+      },
+      {
+        "id": 43,
+        "state": "Andhra Pradesh",
+        "fish_name": "Common Carp",
+        "indian_name": "",
+        "species": "Cyprinus carpio",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 44,
+        "state": "Andhra Pradesh",
+        "fish_name": "Silver Carp",
+        "indian_name": "",
+        "species": "Hypophthalmichthys molitrix",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/silver-carp"
+      },
+      {
+        "id": 45,
+        "state": "Andhra Pradesh",
+        "fish_name": "Grass Carp",
+        "indian_name": "",
+        "species": "Ctenopharyngodon idella",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/grass-carp"
+      },
+      {
+        "id": 46,
+        "state": "Andhra Pradesh",
+        "fish_name": "Pearlspot",
+        "indian_name": "Brackishwater cultured Karimeen",
+        "species": "Etroplus suratensis",
+        "region": "Brackishwater",
+        "type_of_water": "Brackish",
+        "image": "https://stock.adobe.com/search?k=karimeen"
+      },
+      {
+        "id": 47,
+        "state": "Andhra Pradesh",
+        "fish_name": "Gobies",
+        "indian_name": "Small estuarine fishes",
+        "species": "Gobiidae",
+        "region": "Estuarine",
+        "type_of_water": "Brackish",
+        "image": "https://www.shutterstock.com/search/goby-fish"
+      },
+      {
+        "id": 48,
+        "state": "Andhra Pradesh",
+        "fish_name": "Hilsa shad varieties",
+        "indian_name": "",
+        "species": "Tenualosa ilisha and variants",
+        "region": "Estuarine/Marine",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 49,
+        "state": "Andhra Pradesh",
+        "fish_name": "Reef cod",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "Coral reef areas",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/reef-cod"
+      }
+    ],
+  
+    "Karnataka": [
+      {
+        "id": 1,
+        "state": "Karnataka",
+        "fish_name": "Seerfish",
+        "indian_name": "",
+        "species": "Scomberomorus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 2,
+        "state": "Karnataka",
+        "fish_name": "Indian Mackerel",
+        "indian_name": "",
+        "species": "Rastrelliger kanagurta",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 3,
+        "state": "Karnataka",
+        "fish_name": "Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 4,
+        "state": "Karnataka",
+        "fish_name": "Pomfret",
+        "indian_name": "",
+        "species": "Multiple Pomfret species",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 5,
+        "state": "Karnataka",
+        "fish_name": "Silver Pomfret",
+        "indian_name": "",
+        "species": "Pampus argenteus",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/silver-pomfret.html"
+      },
+      {
+        "id": 6,
+        "state": "Karnataka",
+        "fish_name": "Black Pomfret",
+        "indian_name": "",
+        "species": "Parastromateus niger",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.dreamstime.com/photos-images/indian-fish-raw-black-pomfret.html"
+      },
+      {
+        "id": 7,
+        "state": "Karnataka",
+        "fish_name": "Kingfish",
+        "indian_name": "",
+        "species": "Scomberomorus commerson",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 8,
+        "state": "Karnataka",
+        "fish_name": "Tuna",
+        "indian_name": "",
+        "species": "Thunnus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 9,
+        "state": "Karnataka",
+        "fish_name": "Ribbonfish",
+        "indian_name": "",
+        "species": "Trichiurus lepturus",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 10,
+        "state": "Karnataka",
+        "fish_name": "Trevally",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 11,
+        "state": "Karnataka",
+        "fish_name": "Snapper",
+        "indian_name": "",
+        "species": "Lutjanus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 12,
+        "state": "Karnataka",
+        "fish_name": "Grouper",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 13,
+        "state": "Karnataka",
+        "fish_name": "Croaker",
+        "indian_name": "",
+        "species": "Sciaenidae family",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 14,
+        "state": "Karnataka",
+        "fish_name": "Goatfish",
+        "indian_name": "",
+        "species": "Mullidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 15,
+        "state": "Karnataka",
+        "fish_name": "Catfish",
+        "indian_name": "",
+        "species": "Ariidae",
+        "region": "West Coast",
+        "type_of_water": "Estuarine/Marine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 16,
+        "state": "Karnataka",
+        "fish_name": "Eel",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 17,
+        "state": "Karnataka",
+        "fish_name": "Sole",
+        "indian_name": "",
+        "species": "Cynoglossus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 18,
+        "state": "Karnataka",
+        "fish_name": "Lizardfish",
+        "indian_name": "",
+        "species": "Synodontidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 19,
+        "state": "Karnataka",
+        "fish_name": "Threadfin",
+        "indian_name": "",
+        "species": "Polynemidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      },
+      {
+        "id": 20,
+        "state": "Karnataka",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "",
+        "species": "Nemipterus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-bream"
+      },
+      {
+        "id": 21,
+        "state": "Karnataka",
+        "fish_name": "Scat",
+        "indian_name": "",
+        "species": "Scatophagus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scat-fish"
+      },
+      {
+        "id": 22,
+        "state": "Karnataka",
+        "fish_name": "Halfbeak fish",
+        "indian_name": "",
+        "species": "Hemiramphidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/halfbeak-fish"
+      },
+      {
+        "id": 23,
+        "state": "Karnataka",
+        "fish_name": "Needlefish",
+        "indian_name": "",
+        "species": "Belonidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 24,
+        "state": "Karnataka",
+        "fish_name": "Parrotfish",
+        "indian_name": "",
+        "species": "Scaridae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 25,
+        "state": "Karnataka",
+        "fish_name": "Surgeonfish",
+        "indian_name": "",
+        "species": "Acanthuridae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/surgeonfish"
+      },
+      {
+        "id": 26,
+        "state": "Karnataka",
+        "fish_name": "Pufferfish",
+        "indian_name": "",
+        "species": "Tetraodontidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 27,
+        "state": "Karnataka",
+        "fish_name": "Indian Salmon",
+        "indian_name": "",
+        "species": "Elagatis bipinnulata",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 28,
+        "state": "Karnataka",
+        "fish_name": "Hilsa",
+        "indian_name": "",
+        "species": "Tenualosa ilisha",
+        "region": "West Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 29,
+        "state": "Karnataka",
+        "fish_name": "Dolphinfish",
+        "indian_name": "",
+        "species": "Coryphaena hippurus",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 30,
+        "state": "Karnataka",
+        "fish_name": "Escolar",
+        "indian_name": "",
+        "species": "Lepidocybium flavobrunneum",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/escolar-fish"
+      },
+      {
+        "id": 31,
+        "state": "Karnataka",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "",
+        "species": "Trachurus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 32,
+        "state": "Karnataka",
+        "fish_name": "Anchovy",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 33,
+        "state": "Karnataka",
+        "fish_name": "Milkfish",
+        "indian_name": "",
+        "species": "Chanos chanos",
+        "region": "Cultured brackish water",
+        "type_of_water": "Brackish",
+        "image": "https://www.shutterstock.com/search/milkfish"
+      },
+      {
+        "id": 34,
+        "state": "Karnataka",
+        "fish_name": "Tilapia",
+        "indian_name": "",
+        "species": "Oreochromis niloticus",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 35,
+        "state": "Karnataka",
+        "fish_name": "Rohu",
+        "indian_name": "",
+        "species": "Labeo rohita",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/rohu-fish"
+      },
+      {
+        "id": 36,
+        "state": "Karnataka",
+        "fish_name": "Catla",
+        "indian_name": "",
+        "species": "Catla catla",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/catla-fish"
+      },
+      {
+        "id": 37,
+        "state": "Karnataka",
+        "fish_name": "Mrigal",
+        "indian_name": "",
+        "species": "Cirrhinus mrigala",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mrigal-fish"
+      },
+      {
+        "id": 38,
+        "state": "Karnataka",
+        "fish_name": "Grass Carp",
+        "indian_name": "",
+        "species": "Ctenopharyngodon idella",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/grass-carp"
+      },
+      {
+        "id": 39,
+        "state": "Karnataka",
+        "fish_name": "Silver Carp",
+        "indian_name": "",
+        "species": "Hypophthalmichthys molitrix",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/silver-carp"
+      },
+      {
+        "id": 40,
+        "state": "Karnataka",
+        "fish_name": "Common Carp",
+        "indian_name": "",
+        "species": "Cyprinus carpio",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 41,
+        "state": "Karnataka",
+        "fish_name": "Pangasius",
+        "indian_name": "",
+        "species": "Pangasius spp.",
+        "region": "Cultured/Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 42,
+        "state": "Karnataka",
+        "fish_name": "Murrel",
+        "indian_name": "",
+        "species": "Channa striata",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/murrel-fish"
+      },
+      {
+        "id": 43,
+        "state": "Karnataka",
+        "fish_name": "Mahseer",
+        "indian_name": "",
+        "species": "Tor spp.",
+        "region": "Riverine",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mahseer"
+      },
+      {
+        "id": 44,
+        "state": "Karnataka",
+        "fish_name": "Gobies",
+        "indian_name": "",
+        "species": "Gobiidae",
+        "region": "Estuarine",
+        "type_of_water": "Brackish",
+        "image": "https://www.shutterstock.com/search/goby-fish"
+      },
+      {
+        "id": 45,
+        "state": "Karnataka",
+        "fish_name": "Flatfish",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flatfish"
+      },
+      {
+        "id": 46,
+        "state": "Karnataka",
+        "fish_name": "Scorpionfish",
+        "indian_name": "",
+        "species": "Scorpaenidae",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scorpionfish"
+      },
+      {
+        "id": 47,
+        "state": "Karnataka",
+        "fish_name": "Rock cod",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/rock-cod"
+      },
+      {
+        "id": 48,
+        "state": "Karnataka",
+        "fish_name": "Indian Pompano",
+        "indian_name": "",
+        "species": "Trachinotus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-pompano"
+      },
+      {
+        "id": 49,
+        "state": "Karnataka",
+        "fish_name": "Jewfish",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/jewfish"
+      },
+      {
+        "id": 50,
+        "state": "Karnataka",
+        "fish_name": "Sweetlip",
+        "indian_name": "",
+        "species": "Plectorhinchus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sweetlip-fish"
+      }
+    ],
+  
+    "Goa": [
+      {
+        "id": 1,
+        "state": "Goa",
+        "fish_name": "Kingfish",
+        "indian_name": "",
+        "species": "Scomberomorus commerson",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/kingfish"
+      },
+      {
+        "id": 2,
+        "state": "Goa",
+        "fish_name": "Pomfret",
+        "indian_name": "",
+        "species": "Multiple Pomfret species",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 3,
+        "state": "Goa",
+        "fish_name": "Silver Pomfret",
+        "indian_name": "",
+        "species": "Pampus argenteus",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/silver-pomfret.html"
+      },
+      {
+        "id": 4,
+        "state": "Goa",
+        "fish_name": "Black Pomfret",
+        "indian_name": "",
+        "species": "Parastromateus niger",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.dreamstime.com/photos-images/indian-fish-raw-black-pomfret.html"
+      },
+      {
+        "id": 5,
+        "state": "Goa",
+        "fish_name": "White Pomfret",
+        "indian_name": "",
+        "species": "Pampus chinensis",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.pescafresh.com/productdetail.aspx?pid=7"
+      },
+      {
+        "id": 6,
+        "state": "Goa",
+        "fish_name": "Mackerel",
+        "indian_name": "",
+        "species": "Rastrelliger kanagurta",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 7,
+        "state": "Goa",
+        "fish_name": "Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 8,
+        "state": "Goa",
+        "fish_name": "Anchovy",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 9,
+        "state": "Goa",
+        "fish_name": "Ribbonfish",
+        "indian_name": "",
+        "species": "Trichiurus lepturus",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 10,
+        "state": "Goa",
+        "fish_name": "Tuna",
+        "indian_name": "",
+        "species": "Thunnus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 11,
+        "state": "Goa",
+        "fish_name": "Yellowfin Tuna",
+        "indian_name": "",
+        "species": "Thunnus albacares",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/yellowfin-tuna"
+      },
+      {
+        "id": 12,
+        "state": "Goa",
+        "fish_name": "Skipjack Tuna",
+        "indian_name": "",
+        "species": "Katsuwonus pelamis",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/skipjack-tuna"
+      },
+      {
+        "id": 13,
+        "state": "Goa",
+        "fish_name": "Barracuda",
+        "indian_name": "",
+        "species": "Sphyraena spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/barracuda-fish"
+      },
+      {
+        "id": 14,
+        "state": "Goa",
+        "fish_name": "Croaker",
+        "indian_name": "",
+        "species": "Sciaenidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 15,
+        "state": "Goa",
+        "fish_name": "Trevally",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 16,
+        "state": "Goa",
+        "fish_name": "Snapper",
+        "indian_name": "",
+        "species": "Lutjanus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 17,
+        "state": "Goa",
+        "fish_name": "Grouper",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 18,
+        "state": "Goa",
+        "fish_name": "Catfish",
+        "indian_name": "",
+        "species": "Ariidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Estuarine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 19,
+        "state": "Goa",
+        "fish_name": "Eel",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 20,
+        "state": "Goa",
+        "fish_name": "Sole",
+        "indian_name": "",
+        "species": "Cynoglossus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 21,
+        "state": "Goa",
+        "fish_name": "Flatfish",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flatfish"
+      },
+      {
+        "id": 22,
+        "state": "Goa",
+        "fish_name": "Threadfin",
+        "indian_name": "",
+        "species": "Polynemidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      },
+      {
+        "id": 23,
+        "state": "Goa",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "",
+        "species": "Nemipterus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-bream"
+      },
+      {
+        "id": 24,
+        "state": "Goa",
+        "fish_name": "Goatfish",
+        "indian_name": "",
+        "species": "Mullidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 25,
+        "state": "Goa",
+        "fish_name": "Lizardfish",
+        "indian_name": "",
+        "species": "Synodontidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 26,
+        "state": "Goa",
+        "fish_name": "Parrotfish",
+        "indian_name": "",
+        "species": "Scaridae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 27,
+        "state": "Goa",
+        "fish_name": "Surgeonfish",
+        "indian_name": "",
+        "species": "Acanthuridae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/surgeonfish"
+      },
+      {
+        "id": 28,
+        "state": "Goa",
+        "fish_name": "Pufferfish",
+        "indian_name": "",
+        "species": "Tetraodontidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 29,
+        "state": "Goa",
+        "fish_name": "Halfbeak fish",
+        "indian_name": "",
+        "species": "Hemiramphidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/halfbeak-fish"
+      },
+      {
+        "id": 30,
+        "state": "Goa",
+        "fish_name": "Needlefish",
+        "indian_name": "",
+        "species": "Belonidae",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 31,
+        "state": "Goa",
+        "fish_name": "Indian Salmon",
+        "indian_name": "",
+        "species": "Elagatis bipinnulata",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 32,
+        "state": "Goa",
+        "fish_name": "Dolphinfish",
+        "indian_name": "",
+        "species": "Coryphaena hippurus",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 33,
+        "state": "Goa",
+        "fish_name": "Escolar",
+        "indian_name": "",
+        "species": "Lepidocybium flavobrunneum",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/escolar-fish"
+      },
+      {
+        "id": 34,
+        "state": "Goa",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "",
+        "species": "Trachurus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 35,
+        "state": "Goa",
+        "fish_name": "Indian Oil Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/oil-sardine"
+      },
+      {
+        "id": 36,
+        "state": "Goa",
+        "fish_name": "Jewfish",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/jewfish"
+      },
+      {
+        "id": 37,
+        "state": "Goa",
+        "fish_name": "Sweetlip",
+        "indian_name": "",
+        "species": "Plectorhinchus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sweetlip-fish"
+      },
+      {
+        "id": 38,
+        "state": "Goa",
+        "fish_name": "Scat",
+        "indian_name": "",
+        "species": "Scatophagus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scat-fish"
+      },
+      {
+        "id": 39,
+        "state": "Goa",
+        "fish_name": "Hilsa",
+        "indian_name": "",
+        "species": "Tenualosa ilisha",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 40,
+        "state": "Goa",
+        "fish_name": "Rock cod",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/rock-cod"
+      },
+      {
+        "id": 41,
+        "state": "Goa",
+        "fish_name": "Indian Pompano",
+        "indian_name": "",
+        "species": "Trachinotus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-pompano"
+      },
+      {
+        "id": 42,
+        "state": "Goa",
+        "fish_name": "Tilapia",
+        "indian_name": "",
+        "species": "Oreochromis niloticus",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 43,
+        "state": "Goa",
+        "fish_name": "Rohu",
+        "indian_name": "",
+        "species": "Labeo rohita",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/rohu-fish"
+      },
+      {
+        "id": 44,
+        "state": "Goa",
+        "fish_name": "Catla",
+        "indian_name": "",
+        "species": "Catla catla",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/catla-fish"
+      },
+      {
+        "id": 45,
+        "state": "Goa",
+        "fish_name": "Mrigal",
+        "indian_name": "",
+        "species": "Cirrhinus mrigala",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mrigal-fish"
+      },
+      {
+        "id": 46,
+        "state": "Goa",
+        "fish_name": "Pangasius",
+        "indian_name": "",
+        "species": "Pangasius spp.",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 47,
+        "state": "Goa",
+        "fish_name": "Common Carp",
+        "indian_name": "",
+        "species": "Cyprinus carpio",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 48,
+        "state": "Goa",
+        "fish_name": "Grass Carp",
+        "indian_name": "",
+        "species": "Ctenopharyngodon idella",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/grass-carp"
+      },
+      {
+        "id": 49,
+        "state": "Goa",
+        "fish_name": "Silver Carp",
+        "indian_name": "",
+        "species": "Hypophthalmichthys molitrix",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/silver-carp"
+      },
+      {
+        "id": 50,
+        "state": "Goa",
+        "fish_name": "Murrel",
+        "indian_name": "",
+        "species": "Channa striata",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/murrel-fish"
+      }
+    ],
+  
+    "Odisha": [
+      {
+        "id": 1,
+        "state": "Odisha",
+        "fish_name": "Hilsa",
+        "indian_name": "Ilish / Polasa",
+        "species": "Tenualosa ilisha",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 2,
+        "state": "Odisha",
+        "fish_name": "Mackerel",
+        "indian_name": "",
+        "species": "Rastrelliger kanagurta",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 3,
+        "state": "Odisha",
+        "fish_name": "Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 4,
+        "state": "Odisha",
+        "fish_name": "Anchovy",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 5,
+        "state": "Odisha",
+        "fish_name": "Ribbonfish",
+        "indian_name": "",
+        "species": "Trichiurus lepturus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 6,
+        "state": "Odisha",
+        "fish_name": "Pomfret",
+        "indian_name": "",
+        "species": "Multiple Pomfret species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 7,
+        "state": "Odisha",
+        "fish_name": "Kingfish",
+        "indian_name": "",
+        "species": "Scomberomorus commerson",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 8,
+        "state": "Odisha",
+        "fish_name": "Trevally",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 9,
+        "state": "Odisha",
+        "fish_name": "Snapper",
+        "indian_name": "",
+        "species": "Lutjanus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 10,
+        "state": "Odisha",
+        "fish_name": "Grouper",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 11,
+        "state": "Odisha",
+        "fish_name": "Croaker",
+        "indian_name": "",
+        "species": "Sciaenidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 12,
+        "state": "Odisha",
+        "fish_name": "Threadfin",
+        "indian_name": "",
+        "species": "Polynemus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      },
+      {
+        "id": 13,
+        "state": "Odisha",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "",
+        "species": "Nemipterus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-bream"
+      },
+      {
+        "id": 14,
+        "state": "Odisha",
+        "fish_name": "Goatfish",
+        "indian_name": "",
+        "species": "Mullidae",
+        "region": "South-East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 15,
+        "state": "Odisha",
+        "fish_name": "Lizardfish",
+        "indian_name": "",
+        "species": "Synodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 16,
+        "state": "Odisha",
+        "fish_name": "Sole",
+        "indian_name": "",
+        "species": "Cynoglossus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 17,
+        "state": "Odisha",
+        "fish_name": "Eel",
+        "indian_name": "",
+        "species": "Multiple eel species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 18,
+        "state": "Odisha",
+        "fish_name": "Catfish",
+        "indian_name": "",
+        "species": "Ariidae",
+        "region": "East Coast",
+        "type_of_water": "Estuarine/Marine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 19,
+        "state": "Odisha",
+        "fish_name": "Parrotfish",
+        "indian_name": "",
+        "species": "Scaridae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 20,
+        "state": "Odisha",
+        "fish_name": "Pufferfish",
+        "indian_name": "",
+        "species": "Tetraodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 21,
+        "state": "Odisha",
+        "fish_name": "Halfbeak fish",
+        "indian_name": "",
+        "species": "Hemiramphidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/halfbeak-fish"
+      },
+      {
+        "id": 22,
+        "state": "Odisha",
+        "fish_name": "Needlefish",
+        "indian_name": "",
+        "species": "Belonidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 23,
+        "state": "Odisha",
+        "fish_name": "Dolphinfish",
+        "indian_name": "",
+        "species": "Coryphaena hippurus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 24,
+        "state": "Odisha",
+        "fish_name": "Escolar",
+        "indian_name": "",
+        "species": "Lepidocybium flavobrunneum",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/escolar-fish"
+      },
+      {
+        "id": 25,
+        "state": "Odisha",
+        "fish_name": "Indian Salmon",
+        "indian_name": "",
+        "species": "Elagatis bipinnulata",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 26,
+        "state": "Odisha",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "",
+        "species": "Trachurus spp.",
+        "region": "West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 27,
+        "state": "Odisha",
+        "fish_name": "Indian Oil Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/oil-sardine"
+      },
+      {
+        "id": 28,
+        "state": "Odisha",
+        "fish_name": "Scat",
+        "indian_name": "",
+        "species": "Scatophagus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scat-fish"
+      },
+      {
+        "id": 29,
+        "state": "Odisha",
+        "fish_name": "Rock cod",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/rock-cod"
+      },
+      {
+        "id": 30,
+        "state": "Odisha",
+        "fish_name": "Sweetlip",
+        "indian_name": "",
+        "species": "Plectorhinchus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sweetlip-fish"
+      },
+      {
+        "id": 31,
+        "state": "Odisha",
+        "fish_name": "Hilsa shad",
+        "indian_name": "",
+        "species": "Tenualosa ilisha varieties",
+        "region": "East Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 32,
+        "state": "Odisha",
+        "fish_name": "Tilapia",
+        "indian_name": "",
+        "species": "Oreochromis niloticus",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 33,
+        "state": "Odisha",
+        "fish_name": "Rohu",
+        "indian_name": "",
+        "species": "Labeo rohita",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/rohu-fish"
+      },
+      {
+        "id": 34,
+        "state": "Odisha",
+        "fish_name": "Catla",
+        "indian_name": "",
+        "species": "Catla catla",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/catla-fish"
+      },
+      {
+        "id": 35,
+        "state": "Odisha",
+        "fish_name": "Mrigal",
+        "indian_name": "",
+        "species": "Cirrhinus mrigala",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mrigal-fish"
+      },
+      {
+        "id": 36,
+        "state": "Odisha",
+        "fish_name": "Calbasu",
+        "indian_name": "",
+        "species": "Labeo calbasu",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/calbasu-fish"
+      },
+      {
+        "id": 37,
+        "state": "Odisha",
+        "fish_name": "Grass Carp",
+        "indian_name": "",
+        "species": "Ctenopharyngodon idella",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/grass-carp"
+      },
+      {
+        "id": 38,
+        "state": "Odisha",
+        "fish_name": "Silver Carp",
+        "indian_name": "",
+        "species": "Hypophthalmichthys molitrix",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/silver-carp"
+      },
+      {
+        "id": 39,
+        "state": "Odisha",
+        "fish_name": "Common Carp",
+        "indian_name": "",
+        "species": "Cyprinus carpio",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 40,
+        "state": "Odisha",
+        "fish_name": "Murrel",
+        "indian_name": "",
+        "species": "Channa striata",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/murrel-fish"
+      },
+      {
+        "id": 41,
+        "state": "Odisha",
+        "fish_name": "Snakehead",
+        "indian_name": "",
+        "species": "Channa spp.",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/snakehead-fish"
+      },
+      {
+        "id": 42,
+        "state": "Odisha",
+        "fish_name": "Pangasius",
+        "indian_name": "",
+        "species": "Pangasius spp.",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 43,
+        "state": "Odisha",
+        "fish_name": "Gobies",
+        "indian_name": "",
+        "species": "Gobiidae family",
+        "region": "Estuarine",
+        "type_of_water": "Brackish",
+        "image": "https://www.shutterstock.com/search/goby-fish"
+      },
+      {
+        "id": 44,
+        "state": "Odisha",
+        "fish_name": "Indian Pompano",
+        "indian_name": "",
+        "species": "Trachinotus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-pompano"
+      },
+      {
+        "id": 45,
+        "state": "Odisha",
+        "fish_name": "Jewfish",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/jewfish"
+      },
+      {
+        "id": 46,
+        "state": "Odisha",
+        "fish_name": "Flatfish",
+        "indian_name": "",
+        "species": "Multiple species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flatfish"
+      },
+      {
+        "id": 47,
+        "state": "Odisha",
+        "fish_name": "Trout Barb",
+        "indian_name": "",
+        "species": "Raiamas bola",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/trout-barb"
+      },
+      {
+        "id": 48,
+        "state": "Odisha",
+        "fish_name": "Anchovy fry",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 49,
+        "state": "Odisha",
+        "fish_name": "Scorpionfish",
+        "indian_name": "",
+        "species": "Scorpaenidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scorpionfish"
+      },
+      {
+        "id": 50,
+        "state": "Odisha",
+        "fish_name": "Reef cod",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/reef-cod"
+      }
+    ],
+  
+    "West Bengal": [
+      {
+        "id": 1,
+        "state": "West Bengal",
+        "fish_name": "Hilsa",
+        "indian_name": "Ilish",
+        "species": "Tenualosa ilisha",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/hilsa-fish"
+      },
+      {
+        "id": 2,
+        "state": "West Bengal",
+        "fish_name": "Rohu",
+        "indian_name": "",
+        "species": "Labeo rohita",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/rohu-fish"
+      },
+      {
+        "id": 3,
+        "state": "West Bengal",
+        "fish_name": "Catla",
+        "indian_name": "",
+        "species": "Catla catla",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/catla-fish"
+      },
+      {
+        "id": 4,
+        "state": "West Bengal",
+        "fish_name": "Mrigal",
+        "indian_name": "",
+        "species": "Cirrhinus mrigala",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/mrigal-fish"
+      },
+      {
+        "id": 5,
+        "state": "West Bengal",
+        "fish_name": "Calbasu",
+        "indian_name": "",
+        "species": "Labeo calbasu",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/calbasu-fish"
+      },
+      {
+        "id": 6,
+        "state": "West Bengal",
+        "fish_name": "Bata",
+        "indian_name": "",
+        "species": "Labeo bata",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/bata-fish"
+      },
+      {
+        "id": 7,
+        "state": "West Bengal",
+        "fish_name": "Tangra",
+        "indian_name": "",
+        "species": "Mystus tengara",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tangra-fish"
+      },
+      {
+        "id": 8,
+        "state": "West Bengal",
+        "fish_name": "Magur",
+        "indian_name": "",
+        "species": "Clarias batrachus",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/magur-fish"
+      },
+      {
+        "id": 9,
+        "state": "West Bengal",
+        "fish_name": "Singhi",
+        "indian_name": "",
+        "species": "Heteropneustes fossilis",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/singhi-fish"
+      },
+      {
+        "id": 10,
+        "state": "West Bengal",
+        "fish_name": "Pabda",
+        "indian_name": "",
+        "species": "Ompok pabda",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pabda-fish"
+      },
+      {
+        "id": 11,
+        "state": "West Bengal",
+        "fish_name": "Koi",
+        "indian_name": "",
+        "species": "Anabas testudineus",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/koi-fish"
+      },
+      {
+        "id": 12,
+        "state": "West Bengal",
+        "fish_name": "Tilapia",
+        "indian_name": "",
+        "species": "Oreochromis niloticus",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/tilapia"
+      },
+      {
+        "id": 13,
+        "state": "West Bengal",
+        "fish_name": "Common Carp",
+        "indian_name": "",
+        "species": "Cyprinus carpio",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/common-carp"
+      },
+      {
+        "id": 14,
+        "state": "West Bengal",
+        "fish_name": "Grass Carp",
+        "indian_name": "",
+        "species": "Ctenopharyngodon idella",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/grass-carp"
+      },
+      {
+        "id": 15,
+        "state": "West Bengal",
+        "fish_name": "Silver Carp",
+        "indian_name": "",
+        "species": "Hypophthalmichthys molitrix",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/silver-carp"
+      },
+      {
+        "id": 16,
+        "state": "West Bengal",
+        "fish_name": "Snakehead",
+        "indian_name": "",
+        "species": "Channa spp.",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/snakehead-fish"
+      },
+      {
+        "id": 17,
+        "state": "West Bengal",
+        "fish_name": "Murrel",
+        "indian_name": "",
+        "species": "Channa striata",
+        "region": "Freshwater Inland",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/murrel-fish"
+      },
+      {
+        "id": 18,
+        "state": "West Bengal",
+        "fish_name": "Pangasius",
+        "indian_name": "",
+        "species": "Pangasius spp.",
+        "region": "Farmed",
+        "type_of_water": "Freshwater",
+        "image": "https://www.shutterstock.com/search/pangasius"
+      },
+      {
+        "id": 19,
+        "state": "West Bengal",
+        "fish_name": "Anchovy",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 20,
+        "state": "West Bengal",
+        "fish_name": "Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 21,
+        "state": "West Bengal",
+        "fish_name": "Mackerel",
+        "indian_name": "",
+        "species": "Rastrelliger kanagurta",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 22,
+        "state": "West Bengal",
+        "fish_name": "Pomfret",
+        "indian_name": "",
+        "species": "Multiple Pomfret species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 23,
+        "state": "West Bengal",
+        "fish_name": "Kingfish",
+        "indian_name": "",
+        "species": "Scomberomorus guttatus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 24,
+        "state": "West Bengal",
+        "fish_name": "Croaker",
+        "indian_name": "",
+        "species": "Sciaenidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 25,
+        "state": "West Bengal",
+        "fish_name": "Jewfish",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/jewfish"
+      },
+      {
+        "id": 26,
+        "state": "West Bengal",
+        "fish_name": "Threadfin",
+        "indian_name": "",
+        "species": "Polynemidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      },
+      {
+        "id": 27,
+        "state": "West Bengal",
+        "fish_name": "Trevally",
+        "indian_name": "",
+        "species": "Caranx spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 28,
+        "state": "West Bengal",
+        "fish_name": "Snapper",
+        "indian_name": "",
+        "species": "Lutjanus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/snapper-fish"
+      },
+      {
+        "id": 29,
+        "state": "West Bengal",
+        "fish_name": "Grouper",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 30,
+        "state": "West Bengal",
+        "fish_name": "Ribbonfish",
+        "indian_name": "",
+        "species": "Trichiurus lepturus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 31,
+        "state": "West Bengal",
+        "fish_name": "Sole",
+        "indian_name": "",
+        "species": "Cynoglossus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 32,
+        "state": "West Bengal",
+        "fish_name": "Catfish",
+        "indian_name": "",
+        "species": "Ariidae",
+        "region": "East Coast",
+        "type_of_water": "Estuarine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 33,
+        "state": "West Bengal",
+        "fish_name": "Goatfish",
+        "indian_name": "",
+        "species": "Mullidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 34,
+        "state": "West Bengal",
+        "fish_name": "Scat",
+        "indian_name": "",
+        "species": "Scatophagus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scat-fish"
+      },
+      {
+        "id": 35,
+        "state": "West Bengal",
+        "fish_name": "Lizardfish",
+        "indian_name": "",
+        "species": "Synodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 36,
+        "state": "West Bengal",
+        "fish_name": "Needlefish",
+        "indian_name": "",
+        "species": "Belonidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/needlefish"
+      },
+      {
+        "id": 37,
+        "state": "West Bengal",
+        "fish_name": "Halfbeak fish",
+        "indian_name": "",
+        "species": "Hemiramphidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/halfbeak-fish"
+      },
+      {
+        "id": 38,
+        "state": "West Bengal",
+        "fish_name": "Dolphinfish",
+        "indian_name": "",
+        "species": "Coryphaena hippurus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 39,
+        "state": "West Bengal",
+        "fish_name": "Escolar",
+        "indian_name": "",
+        "species": "Lepidocybium flavobrunneum",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/escolar-fish"
+      },
+      {
+        "id": 40,
+        "state": "West Bengal",
+        "fish_name": "Indian Salmon",
+        "indian_name": "",
+        "species": "Elagatis bipinnulata",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 41,
+        "state": "West Bengal",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "",
+        "species": "Trachurus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 42,
+        "state": "West Bengal",
+        "fish_name": "Indian Oil Sardine",
+        "indian_name": "",
+        "species": "Sardinella longiceps",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/oil-sardine"
+      },
+      {
+        "id": 43,
+        "state": "West Bengal",
+        "fish_name": "Parrotfish",
+        "indian_name": "",
+        "species": "Scaridae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 44,
+        "state": "West Bengal",
+        "fish_name": "Pufferfish",
+        "indian_name": "",
+        "species": "Tetraodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 45,
+        "state": "West Bengal",
+        "fish_name": "Rock cod",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/rock-cod"
+      },
+      {
+        "id": 46,
+        "state": "West Bengal",
+        "fish_name": "Sweetlip",
+        "indian_name": "",
+        "species": "Plectorhinchus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sweetlip-fish"
+      },
+      {
+        "id": 47,
+        "state": "West Bengal",
+        "fish_name": "Gobies",
+        "indian_name": "",
+        "species": "Gobiidae family",
+        "region": "Estuarine",
+        "type_of_water": "Brackish",
+        "image": "https://www.shutterstock.com/search/goby-fish"
+      },
+      {
+        "id": 48,
+        "state": "West Bengal",
+        "fish_name": "Anchovy fry",
+        "indian_name": "",
+        "species": "Stolephorus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 49,
+        "state": "West Bengal",
+        "fish_name": "Scorpionfish",
+        "indian_name": "",
+        "species": "Scorpaenidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scorpionfish"
+      },
+      {
+        "id": 50,
+        "state": "West Bengal",
+        "fish_name": "Reef cod",
+        "indian_name": "",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/reef-cod"
+      }
+    ],
+  
+    "Kerala Popular": [
+      {
+        "id": 1,
+        "state": "Kerala",
+        "fish_name": "Sardine",
+        "indian_name": "Mathi",
+        "species": "Sardinella longiceps",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 2,
+        "state": "Kerala",
+        "fish_name": "Mackerel",
+        "indian_name": "Ayala",
+        "species": "Rastrelliger kanagurta",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 3,
+        "state": "Kerala",
+        "fish_name": "Tuna",
+        "indian_name": "Choora",
+        "species": "Thunnus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 4,
+        "state": "Kerala",
+        "fish_name": "Seer fish",
+        "indian_name": "Neymeen",
+        "species": "Scomberomorus guttatus",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 5,
+        "state": "Kerala",
+        "fish_name": "Pomfret",
+        "indian_name": "Avoli",
+        "species": "Multiple Pomfret species",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 6,
+        "state": "Kerala",
+        "fish_name": "Anchovy",
+        "indian_name": "Netholi",
+        "species": "Stolephorus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 7,
+        "state": "Kerala",
+        "fish_name": "Barracuda",
+        "indian_name": "Sheelavu",
+        "species": "Sphyraena spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/barracuda-fish"
+      },
+      {
+        "id": 8,
+        "state": "Kerala",
+        "fish_name": "Ribbonfish",
+        "indian_name": "Vaalan meen",
+        "species": "Trichiurus lepturus",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 9,
+        "state": "Kerala",
+        "fish_name": "Catfish",
+        "indian_name": "Manthal",
+        "species": "Ariidae",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Estuarine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 10,
+        "state": "Kerala",
+        "fish_name": "Shark",
+        "indian_name": "Sura",
+        "species": "Multiple species",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/shark"
+      },
+      {
+        "id": 11,
+        "state": "Kerala",
+        "fish_name": "Silver Biddy",
+        "indian_name": "Mullan",
+        "species": "Gerres spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/silver-biddy"
+      },
+      {
+        "id": 12,
+        "state": "Kerala",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "Kilimeen",
+        "species": "Nemipterus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-bream"
+      },
+      {
+        "id": 13,
+        "state": "Kerala",
+        "fish_name": "Emperor",
+        "indian_name": "Vilameen",
+        "species": "Lethrinus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/emperor-fish"
+      },
+      {
+        "id": 14,
+        "state": "Kerala",
+        "fish_name": "Indian Salmon",
+        "indian_name": "Kaala",
+        "species": "Elagatis bipinnulata",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 15,
+        "state": "Kerala",
+        "fish_name": "Sole fish",
+        "indian_name": "Maanthal",
+        "species": "Cynoglossus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 16,
+        "state": "Kerala",
+        "fish_name": "Flatfish",
+        "indian_name": "Paaval",
+        "species": "Multiple species",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flatfish"
+      },
+      {
+        "id": 17,
+        "state": "Kerala",
+        "fish_name": "Eel",
+        "indian_name": "Vaala",
+        "species": "Multiple eel species",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 18,
+        "state": "Kerala",
+        "fish_name": "Ladyfish",
+        "indian_name": "Kilangan",
+        "species": "Elops spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/ladyfish"
+      },
+      {
+        "id": 19,
+        "state": "Kerala",
+        "fish_name": "Croaker",
+        "indian_name": "Kora",
+        "species": "Johnius spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 20,
+        "state": "Kerala",
+        "fish_name": "Jewfish",
+        "indian_name": "Koori",
+        "species": "Epinephelus spp.",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/jewfish"
+      },
+      {
+        "id": 21,
+        "state": "Kerala",
+        "fish_name": "Flying Fish",
+        "indian_name": "Parava",
+        "species": "Exocoetidae",
+        "region": "South-West Coast (Arabian Sea)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flying-fish"
+      },
+      {
+        "id": 22,
+        "state": "Kerala",
+        "fish_name": "Trevally",
+        "indian_name": "Vatta",
+        "species": "Caranx spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 23,
+        "state": "Kerala",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "Ayakkura",
+        "species": "Trachurus spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 24,
+        "state": "Kerala",
+        "fish_name": "Tuna Bonito",
+        "indian_name": "Kudari",
+        "species": "Euthynnus affinis",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 25,
+        "state": "Kerala",
+        "fish_name": "Red Snapper",
+        "indian_name": "Chempalli",
+        "species": "Lutjanus malabaricus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/red-snapper"
+      },
+      {
+        "id": 26,
+        "state": "Kerala",
+        "fish_name": "White Snapper",
+        "indian_name": "Vellameen",
+        "species": "Lutjanus argentimaculatus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/white-snapper"
+      },
+      {
+        "id": 27,
+        "state": "Kerala",
+        "fish_name": "Grey Mullet",
+        "indian_name": "Thirutha",
+        "species": "Mugil cephalus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/mullet-fish"
+      },
+      {
+        "id": 28,
+        "state": "Kerala",
+        "fish_name": "Mullets",
+        "indian_name": "Kanambu",
+        "species": "Mugilidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/mullet-fish"
+      },
+      {
+        "id": 29,
+        "state": "Kerala",
+        "fish_name": "Parrotfish",
+        "indian_name": "Kili meen",
+        "species": "Scaridae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 30,
+        "state": "Kerala",
+        "fish_name": "Surgeonfish",
+        "indian_name": "Valutha",
+        "species": "Acanthuridae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/surgeonfish"
+      },
+      {
+        "id": 31,
+        "state": "Kerala",
+        "fish_name": "Grouper",
+        "indian_name": "Pulli meen",
+        "species": "Epinephelus spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 32,
+        "state": "Kerala",
+        "fish_name": "Triggerfish",
+        "indian_name": "Poovalan",
+        "species": "Balistidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/triggerfish"
+      },
+      {
+        "id": 33,
+        "state": "Kerala",
+        "fish_name": "Scad",
+        "indian_name": "Parava Ayala",
+        "species": "Decapterus spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scad-fish"
+      },
+      {
+        "id": 34,
+        "state": "Kerala",
+        "fish_name": "Bigeye Tuna",
+        "indian_name": "Choorameen",
+        "species": "Thunnus obesus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/bigeye-tuna"
+      },
+      {
+        "id": 35,
+        "state": "Kerala",
+        "fish_name": "Skipjack Tuna",
+        "indian_name": "Attu Choora",
+        "species": "Katsuwonus pelamis",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/skipjack-tuna"
+      },
+      {
+        "id": 36,
+        "state": "Kerala",
+        "fish_name": "Marlin",
+        "indian_name": "Thiriyan",
+        "species": "Makaira spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/marlin-fish"
+      },
+      {
+        "id": 37,
+        "state": "Kerala",
+        "fish_name": "Sailfish",
+        "indian_name": "Olakkuda",
+        "species": "Istiophorus platypterus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sailfish"
+      },
+      {
+        "id": 38,
+        "state": "Kerala",
+        "fish_name": "Dolphin Fish",
+        "indian_name": "Manthari",
+        "species": "Coryphaena hippurus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 39,
+        "state": "Kerala",
+        "fish_name": "Rock Cod",
+        "indian_name": "Chempally",
+        "species": "Epinephelus spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/rock-cod"
+      },
+      {
+        "id": 40,
+        "state": "Kerala",
+        "fish_name": "Lizardfish",
+        "indian_name": "Pachil meen",
+        "species": "Synodontidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 41,
+        "state": "Kerala",
+        "fish_name": "Pufferfish",
+        "indian_name": "Kaanan meen",
+        "species": "Tetraodontidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 42,
+        "state": "Kerala",
+        "fish_name": "Boxfish",
+        "indian_name": "Katta meen",
+        "species": "Ostraciidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/boxfish"
+      },
+      {
+        "id": 43,
+        "state": "Kerala",
+        "fish_name": "Pipefish",
+        "indian_name": "Olam meen",
+        "species": "Syngnathidae",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pipefish"
+      },
+      {
+        "id": 44,
+        "state": "Kerala",
+        "fish_name": "Seahorse",
+        "indian_name": "Kudira meen",
+        "species": "Hippocampus spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seahorse"
+      },
+      {
+        "id": 45,
+        "state": "Kerala",
+        "fish_name": "Cobia",
+        "indian_name": "Mothi meen",
+        "species": "Rachycentron canadum",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/cobia-fish"
+      },
+      {
+        "id": 46,
+        "state": "Kerala",
+        "fish_name": "Barramundi",
+        "indian_name": "Bhetki",
+        "species": "Lates calcarifer",
+        "region": "South-West Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/barramundi"
+      },
+      {
+        "id": 47,
+        "state": "Kerala",
+        "fish_name": "Silver Pomfret",
+        "indian_name": "Vellavali",
+        "species": "Pampus argenteus",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/silver-pomfret.html"
+      },
+      {
+        "id": 48,
+        "state": "Kerala",
+        "fish_name": "Black Pomfret",
+        "indian_name": "Karivali",
+        "species": "Parastromateus niger",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.dreamstime.com/photos-images/indian-fish-raw-black-pomfret.html"
+      },
+      {
+        "id": 49,
+        "state": "Kerala",
+        "fish_name": "Spotted Sardine",
+        "indian_name": "Mathi Chala",
+        "species": "Sardinella spp.",
+        "region": "South-West Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 50,
+        "state": "Kerala",
+        "fish_name": "Glassfish",
+        "indian_name": "Oli meen",
+        "species": "Ambassidae family",
+        "region": "South-West Coast",
+        "type_of_water": "Marine/Freshwater",
+        "image": "https://www.shutterstock.com/search/glassfish"
+      }
+    ],
+  
+    "Tamil Nadu Popular": [
+      {
+        "id": 1,
+        "state": "Tamil Nadu",
+        "fish_name": "Sardine",
+        "indian_name": "Mathi",
+        "species": "Sardinella longiceps",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 2,
+        "state": "Tamil Nadu",
+        "fish_name": "Mackerel",
+        "indian_name": "Ayila",
+        "species": "Rastrelliger kanagurta",
+        "region": "East Coast (Bay of Bengal)",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-mackerel-fish"
+      },
+      {
+        "id": 3,
+        "state": "Tamil Nadu",
+        "fish_name": "Seer Fish",
+        "indian_name": "Vanjaram",
+        "species": "Scomberomorus guttatus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 4,
+        "state": "Tamil Nadu",
+        "fish_name": "Pomfret",
+        "indian_name": "Vavval",
+        "species": "Multiple Pomfret species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://stock.adobe.com/search?k=pomfret"
+      },
+      {
+        "id": 5,
+        "state": "Tamil Nadu",
+        "fish_name": "Tuna",
+        "indian_name": "Sura meen",
+        "species": "Thunnus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/tuna-fish"
+      },
+      {
+        "id": 6,
+        "state": "Tamil Nadu",
+        "fish_name": "Anchovy",
+        "indian_name": "Nethili",
+        "species": "Stolephorus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/anchovy-fish"
+      },
+      {
+        "id": 7,
+        "state": "Tamil Nadu",
+        "fish_name": "Ribbonfish",
+        "indian_name": "Vaalai meen",
+        "species": "Trichiurus lepturus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://seafood-india.com/ribbon-fish"
+      },
+      {
+        "id": 8,
+        "state": "Tamil Nadu",
+        "fish_name": "Barracuda",
+        "indian_name": "Ooli meen",
+        "species": "Sphyraena spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/barracuda-fish"
+      },
+      {
+        "id": 9,
+        "state": "Tamil Nadu",
+        "fish_name": "Catfish",
+        "indian_name": "Keluthi",
+        "species": "Ariidae",
+        "region": "East Coast",
+        "type_of_water": "Estuarine/Marine",
+        "image": "https://www.shutterstock.com/search/catfish"
+      },
+      {
+        "id": 10,
+        "state": "Tamil Nadu",
+        "fish_name": "Shark",
+        "indian_name": "Sura meen",
+        "species": "Multiple shark species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/shark"
+      },
+      {
+        "id": 11,
+        "state": "Tamil Nadu",
+        "fish_name": "Croaker",
+        "indian_name": "Koduva",
+        "species": "Sciaenidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/croaker-fish"
+      },
+      {
+        "id": 12,
+        "state": "Tamil Nadu",
+        "fish_name": "Trevally",
+        "indian_name": "Parai",
+        "species": "Caranx spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/trevally-fish"
+      },
+      {
+        "id": 13,
+        "state": "Tamil Nadu",
+        "fish_name": "Silver Biddy",
+        "indian_name": "Maanavalai",
+        "species": "Gerres spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/silver-biddy"
+      },
+      {
+        "id": 14,
+        "state": "Tamil Nadu",
+        "fish_name": "Threadfin Bream",
+        "indian_name": "Kilimeen",
+        "species": "Nemipterus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-bream"
+      },
+      {
+        "id": 15,
+        "state": "Tamil Nadu",
+        "fish_name": "Emperor",
+        "indian_name": "Sankara",
+        "species": "Lethrinus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/emperor-fish"
+      },
+      {
+        "id": 16,
+        "state": "Tamil Nadu",
+        "fish_name": "Red Snapper",
+        "indian_name": "Sankara meen",
+        "species": "Lutjanus malabaricus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/red-snapper"
+      },
+      {
+        "id": 17,
+        "state": "Tamil Nadu",
+        "fish_name": "White Snapper",
+        "indian_name": "Vellai Sankara",
+        "species": "Lutjanus argentimaculatus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/white-snapper"
+      },
+      {
+        "id": 18,
+        "state": "Tamil Nadu",
+        "fish_name": "Mullets",
+        "indian_name": "Valai",
+        "species": "Mugilidae",
+        "region": "East Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/mullet-fish"
+      },
+      {
+        "id": 19,
+        "state": "Tamil Nadu",
+        "fish_name": "Ladyfish",
+        "indian_name": "Kola meen",
+        "species": "Elops spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/ladyfish"
+      },
+      {
+        "id": 20,
+        "state": "Tamil Nadu",
+        "fish_name": "Grouper",
+        "indian_name": "Kalan meen",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/grouper-fish"
+      },
+      {
+        "id": 21,
+        "state": "Tamil Nadu",
+        "fish_name": "Jewfish",
+        "indian_name": "Kodi meen",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/jewfish"
+      },
+      {
+        "id": 22,
+        "state": "Tamil Nadu",
+        "fish_name": "Flatfish",
+        "indian_name": "Paaval",
+        "species": "Multiple species",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flatfish"
+      },
+      {
+        "id": 23,
+        "state": "Tamil Nadu",
+        "fish_name": "Sole Fish",
+        "indian_name": "Maanthal",
+        "species": "Cynoglossus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sole-fish"
+      },
+      {
+        "id": 24,
+        "state": "Tamil Nadu",
+        "fish_name": "Eel",
+        "indian_name": "Vaala",
+        "species": "Multiple eel species",
+        "region": "East Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/eel-fish"
+      },
+      {
+        "id": 25,
+        "state": "Tamil Nadu",
+        "fish_name": "Flying Fish",
+        "indian_name": "Parava meen",
+        "species": "Exocoetidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/flying-fish"
+      },
+      {
+        "id": 26,
+        "state": "Tamil Nadu",
+        "fish_name": "Horse Mackerel",
+        "indian_name": "Ayakkura",
+        "species": "Caranx spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/horse-mackerel"
+      },
+      {
+        "id": 27,
+        "state": "Tamil Nadu",
+        "fish_name": "Scad",
+        "indian_name": "Parava Ayila",
+        "species": "Decapterus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/scad-fish"
+      },
+      {
+        "id": 28,
+        "state": "Tamil Nadu",
+        "fish_name": "Bigeye Tuna",
+        "indian_name": "Choorai",
+        "species": "Thunnus obesus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/bigeye-tuna"
+      },
+      {
+        "id": 29,
+        "state": "Tamil Nadu",
+        "fish_name": "Skipjack Tuna",
+        "indian_name": "Attu Choora",
+        "species": "Katsuwonus pelamis",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/skipjack-tuna"
+      },
+      {
+        "id": 30,
+        "state": "Tamil Nadu",
+        "fish_name": "Marlin",
+        "indian_name": "Thiriyan",
+        "species": "Makaira spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/marlin-fish"
+      },
+      {
+        "id": 31,
+        "state": "Tamil Nadu",
+        "fish_name": "Sailfish",
+        "indian_name": "Olakuda",
+        "species": "Istiophorus platypterus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sailfish"
+      },
+      {
+        "id": 32,
+        "state": "Tamil Nadu",
+        "fish_name": "Dolphin Fish",
+        "indian_name": "Manthari",
+        "species": "Coryphaena hippurus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/dolphinfish"
+      },
+      {
+        "id": 33,
+        "state": "Tamil Nadu",
+        "fish_name": "Rock Cod",
+        "indian_name": "Koduva",
+        "species": "Epinephelus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/rock-cod"
+      },
+      {
+        "id": 34,
+        "state": "Tamil Nadu",
+        "fish_name": "Lizardfish",
+        "indian_name": "Pachil meen",
+        "species": "Synodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/lizardfish"
+      },
+      {
+        "id": 35,
+        "state": "Tamil Nadu",
+        "fish_name": "Pufferfish",
+        "indian_name": "Pungan meen",
+        "species": "Tetraodontidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pufferfish"
+      },
+      {
+        "id": 36,
+        "state": "Tamil Nadu",
+        "fish_name": "Boxfish",
+        "indian_name": "Kattai meen",
+        "species": "Ostraciidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/boxfish"
+      },
+      {
+        "id": 37,
+        "state": "Tamil Nadu",
+        "fish_name": "Pipefish",
+        "indian_name": "Ola meen",
+        "species": "Syngnathidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/pipefish"
+      },
+      {
+        "id": 38,
+        "state": "Tamil Nadu",
+        "fish_name": "Seahorse",
+        "indian_name": "Kudirai meen",
+        "species": "Hippocampus spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seahorse"
+      },
+      {
+        "id": 39,
+        "state": "Tamil Nadu",
+        "fish_name": "Cobia",
+        "indian_name": "Kadal Viral",
+        "species": "Rachycentron canadum",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/cobia-fish"
+      },
+      {
+        "id": 40,
+        "state": "Tamil Nadu",
+        "fish_name": "Barramundi",
+        "indian_name": "Koduva",
+        "species": "Lates calcarifer",
+        "region": "East Coast",
+        "type_of_water": "Marine/Estuarine",
+        "image": "https://www.shutterstock.com/search/barramundi"
+      },
+      {
+        "id": 41,
+        "state": "Tamil Nadu",
+        "fish_name": "Kingfish",
+        "indian_name": "Vanjaram",
+        "species": "Scomberomorus guttatus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/seer-fish"
+      },
+      {
+        "id": 42,
+        "state": "Tamil Nadu",
+        "fish_name": "Indian Salmon",
+        "indian_name": "Kaala meen",
+        "species": "Elagatis bipinnulata",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/indian-salmon-fish"
+      },
+      {
+        "id": 43,
+        "state": "Tamil Nadu",
+        "fish_name": "Spotted Sardine",
+        "indian_name": "Pulli Mathi",
+        "species": "Sardinella spp.",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/sardine"
+      },
+      {
+        "id": 44,
+        "state": "Tamil Nadu",
+        "fish_name": "Black Pomfret",
+        "indian_name": "Karuvavval",
+        "species": "Parastromateus niger",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": " "
+      },
+      {
+        "id": 45,
+        "state": "Tamil Nadu",
+        "fish_name": "Silver Pomfret",
+        "indian_name": "Vellavval",
+        "species": "Pampus argenteus",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.alamy.com/stock-photo/silver-pomfret.html"
+      },
+      {
+        "id": 46,
+        "state": "Tamil Nadu",
+        "fish_name": "Surgeonfish",
+        "indian_name": "Valutha meen",
+        "species": "Acanthuridae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/surgeonfish"
+      },
+      {
+        "id": 47,
+        "state": "Tamil Nadu",
+        "fish_name": "Parrotfish",
+        "indian_name": "Kili meen",
+        "species": "Scaridae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/parrotfish"
+      },
+      {
+        "id": 48,
+        "state": "Tamil Nadu",
+        "fish_name": "Triggerfish",
+        "indian_name": "Poovalan meen",
+        "species": "Balistidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/triggerfish"
+      },
+      {
+        "id": 49,
+        "state": "Tamil Nadu",
+        "fish_name": "Goatfish",
+        "indian_name": "Nandu meen",
+        "species": "Mullidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/goatfish"
+      },
+      {
+        "id": 50,
+        "state": "Tamil Nadu",
+        "fish_name": "Threadfin",
+        "indian_name": "Viraal meen",
+        "species": "Polynemidae",
+        "region": "East Coast",
+        "type_of_water": "Marine",
+        "image": "https://www.shutterstock.com/search/threadfin-fish"
+      }
+    ]
+}
